@@ -8,3 +8,4 @@
 7. Release to maven central https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt
 8. Update javadoc in gh-pages (http://softhouse.github.com/jargo/javadoc/jargo/) (should be done automatically sometime in the future)
 9. While waiting for the release to be in maven central issue mvn clean install to use the local copy
+10. Update version in readme.md
