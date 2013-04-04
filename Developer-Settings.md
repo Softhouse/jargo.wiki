@@ -1,9 +1,9 @@
 Git:
 Setting up your user information
-> git config --global user.email "me@here.com"
-> git config --global user.name "My Name (UTF-8 characters allowed)"
+´git config --global user.email "me@here.com"´
+´git config --global user.name "My Name (UTF-8 characters allowed)"´
 Avoiding commits such as [Merge commit](https://github.com/Softhouse/jargo/commit/c1218a4e1cacc30f2d869cf295961ee6a8f064eb) (it makes you use rebase by default instead of merge)
-> git config branch.master.rebase true
+´git config branch.master.rebase true´
 
 Eclipse:
 See [Plugins](https://github.com/Softhouse/jargo/blob/master/config/eclipse.txt)
