@@ -5,6 +5,6 @@
 4. Validate the release by using the staging area
 5. mvn clean verify release:prepare release:perform -DautoVersionSubmodules=true -DdevelopmentVersion=NEXT.VERSION-SNAPSHOT -Dgpg.passphrase=yourpassphrase
 6. git push
-7. Release to maven central https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt
-8. While waiting for the release to be in maven central issue mvn clean install to use the local copy
+7. Release to maven central through [sonatype](https://oss.sonatype.org/) ([Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt))
+8. Whilst waiting for the release to be in maven central issue mvn clean install to use the local copy
 9. Update version in [readme.md](https://github.com/Softhouse/jargo/blob/master/readme.md)
