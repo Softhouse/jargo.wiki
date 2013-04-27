@@ -1,7 +1,8 @@
 1. (Only the first time) Install gpg from http://www.gnupg.org/
   1. If you're like me and use mac you'll install https://www.gpgtools.org/ which by default uses the sub key to sign, follow https://docs.sonatype.org/display/Repository/How+To+Generate+PGP+Signatures+With+Maven#HowToGeneratePGPSignaturesWithMaven-deleteASubKey to remedy this
-  2. Ask me for credentials for the sonatype release/staging areas (stored in .m2/settings.xml)
-2. mvn clean release:prepare release:perform -DautoVersionSubmodules=true -DdevelopmentVersion=NEXT.VERSION-SNAPSHOT
+  2. Tip: If you choose a gpg.passphrase you can put into .m2/settings.xml to avoid entering it all the time
+  3. Ask me for credentials for the sonatype release/staging areas (stored in .m2/settings.xml)
+2. mvn --batch-mode clean release:prepare release:perform -DautoVersionSubmodules=true -DdevelopmentVersion=NEXT.VERSION-SNAPSHOT
 3. Whilst waiting for the release to be in maven central issue mvn clean install to use the local copy
 4. Update version in [readme.md](https://github.com/Softhouse/jargo/blob/master/readme.md) when maven central
 
