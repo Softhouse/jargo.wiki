@@ -5,6 +5,6 @@
 2. mvn --batch-mode clean release:prepare release:perform -DautoVersionSubmodules=true -DdevelopmentVersion=NEXT.VERSION-SNAPSHOT  
   Tip: use -DdryRun=true one time first to avoid unnessecary commits such as [this](https://github.com/Softhouse/jargo/commit/e4e5bdf0b8bda7d66cadfe166ffa804e33fe287f)
 3. Whilst waiting for the release to be in maven central issue mvn clean install to use the local copy
-4. Update version in [readme.md](https://github.com/Softhouse/jargo/blob/master/readme.md) when maven central
+4. Update version in [readme.md](https://github.com/Softhouse/jargo/blob/master/readme.md) when [maven central](http://search.maven.org/#search|gav|1|g%3A%22se.softhouse%22%20AND%20a%3A%22jargo%22) has been updated
 
 See [Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt) for a manual release.
