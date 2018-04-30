@@ -1,6 +1,7 @@
 1. (Only the first time) Install gpg from http://www.gnupg.org/  
   Tip: If you choose a gpg.passphrase you can put into .m2/settings.xml to avoid entering it all the time
-  1. If you're like me and use OS X you should probably install https://www.gpgtools.org/
+   * If you're like me and use OS X you should probably install [https://www.gpgtools.org/](https://www.gpgtools.org/)
+   * For Ubuntu, check [https://help.ubuntu.com/community/GnuPrivacyGuardHowto](https://help.ubuntu.com/community/GnuPrivacyGuardHowto)
   2. Ask me for credentials for the sonatype release/staging areas (stored in .m2/settings.xml)
 2. mvn --batch-mode clean release:prepare release:perform -DautoVersionSubmodules=true -DdevelopmentVersion=NEXT.VERSION-SNAPSHOT  
   Tip: use -DdryRun=true one time first to avoid unnessecary commits such as [this](https://github.com/Softhouse/jargo/commit/e4e5bdf0b8bda7d66cadfe166ffa804e33fe287f)
